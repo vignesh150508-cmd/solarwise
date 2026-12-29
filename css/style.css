@@ -1,0 +1,263 @@
+/* ==========================================================
+   SolarWise - one stylesheet for the whole website
+   1. Colours and fonts     5. Buttons and forms
+   2. Basic elements        6. Page parts, in site order
+   3. Header and footer     7. Small screens
+   4. Layout helpers        8. Reduced motion
+   ========================================================== */
+
+@import url("https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700&family=Mukta:wght@400;500;700&display=swap");
+
+/* ---------- 1. Colours and fonts ---------- */
+:root {
+  color-scheme: light;
+  --navy: #14274e;      /* solar cell blue: headings, dark areas */
+  --navy-light: #2a4275;
+  --blue: #1f5fbf;      /* links, "money gained" bars */
+  --sun: #ffc629;       /* main buttons and highlights */
+  --sky: #e4f1fd;       /* light section background */
+  --white: #ffffff;
+  --ink: #1b2742;       /* normal text */
+  --muted: #53617c;     /* less important text */
+  --line: #c9d6e6;      /* borders */
+  --green: #0f7a4f;     /* success messages */
+  --orange: #c2540a;    /* errors, "still paying back" bars */
+
+  --heading-font: "Baloo 2", "Trebuchet MS", sans-serif;
+  --body-font: "Mukta", "Segoe UI", sans-serif;
+}
+
+/* ---------- 2. Basic elements ---------- */
+*, *::before, *::after { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--white);
+  color: var(--ink);
+  font: 1.125rem/1.6 var(--body-font);
+}
+
+h1, h2, h3 {
+  margin: 0 0 0.5rem;
+  color: var(--navy);
+  font-family: var(--heading-font);
+  line-height: 1.15;
+  text-wrap: balance;
+}
+h1 { font-size: clamp(2.2rem, 5vw, 3.4rem); }
+h2 { font-size: clamp(1.6rem, 3.2vw, 2.2rem); }
+h3 { font-size: 1.3rem; }
+
+p { margin: 0 0 1rem; max-width: 65ch; }
+a { color: var(--blue); }
+img, svg { max-width: 100%; height: auto; display: block; }
+li { margin-bottom: 0.4rem; }
+
+:focus-visible { outline: 3px solid var(--blue); outline-offset: 3px; }
+
+table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+th, td { padding: 0.7rem 0.8rem; border-bottom: 1px solid var(--line); text-align: left; }
+thead th { color: var(--navy); border-bottom: 2px solid var(--navy); }
+
+/* ---------- 3. Header and footer (built by js/layout.js) ---------- */
+.skip-link { position: absolute; left: -999px; }
+.skip-link:focus { left: 1rem; top: 1rem; z-index: 10; padding: 0.5rem 1rem; background: var(--sun); }
+
+.top-bar { background: var(--navy); color: var(--white); }
+.top-bar .wrap { display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: 68px; }
+.logo { display: flex; align-items: center; gap: 0.6rem; color: var(--white); font: 700 1.5rem var(--heading-font); text-decoration: none; }
+.main-menu { display: flex; gap: 0.25rem; }
+.main-menu a { padding: 0.5rem 0.8rem; border-radius: 6px; color: var(--white); text-decoration: none; }
+.main-menu a:hover { background: var(--navy-light); }
+.main-menu a.active { background: var(--sun); color: var(--navy); font-weight: 700; }
+.menu-button { display: none; }
+
+.section-tabs { border-bottom: 1px solid var(--line); background: var(--white); }
+.section-tabs .wrap { display: flex; flex-wrap: wrap; gap: 0 1.5rem; }
+.section-tabs a { padding: 0.6rem 0; border-bottom: 3px solid transparent; color: var(--muted); text-decoration: none; }
+.section-tabs a:hover { color: var(--navy); }
+.section-tabs a[aria-current] { border-color: var(--sun); color: var(--navy); font-weight: 700; }
+
+.site-footer { padding: 2.5rem 0; background: var(--navy); color: var(--white); }
+.site-footer a { color: var(--white); }
+.site-footer .wrap { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 2rem; }
+.site-footer h2 { color: var(--white); font-size: 1.2rem; }
+.site-footer ul { margin: 0; padding: 0; list-style: none; }
+
+/* ---------- 4. Layout helpers ---------- */
+.wrap { width: min(1120px, 100% - 2.5rem); margin-inline: auto; }
+.section { padding: clamp(2.5rem, 6vw, 4.5rem) 0; }
+.section-sky { background: var(--sky); }
+.page-title { padding: clamp(2rem, 5vw, 3.5rem) 0 0; }
+.page-title + .section { padding-top: 2rem; }
+.page-title p { font-size: 1.25rem; color: var(--muted); }
+.two-columns { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(1.5rem, 4vw, 3.5rem); align-items: start; }
+.two-columns > *, .three-columns > * { min-width: 0; }
+.three-columns { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem; }
+.note { color: var(--muted); font-size: 1rem; }
+.table-scroll { overflow-x: auto; }
+[hidden] { display: none !important; }
+
+/* Dark block with lines like the cells of a solar panel */
+.solar-block {
+  padding: clamp(1.25rem, 3vw, 2rem);
+  border-radius: 10px;
+  background-color: var(--navy);
+  background-image:
+    linear-gradient(var(--navy-light) 1px, transparent 1px),
+    linear-gradient(90deg, var(--navy-light) 1px, transparent 1px);
+  background-size: 64px 64px;
+  color: var(--white);
+}
+.solar-block h2, .solar-block h3 { color: var(--white); }
+
+/* ---------- 5. Buttons and forms ---------- */
+.button {
+  display: inline-block;
+  padding: 0.65rem 1.3rem;
+  border: 2px solid var(--sun);
+  border-radius: 8px;
+  background: var(--sun);
+  color: var(--navy);
+  font: 700 1.1rem/1.3 var(--body-font);
+  text-decoration: none;
+  cursor: pointer;
+}
+.button:hover { background: #ffd763; }
+.button:active { transform: translateY(1px); }
+.button:disabled { opacity: 0.6; cursor: default; }
+.button-plain { border-color: var(--navy); background: transparent; }
+.button-plain:hover { background: var(--sky); }
+.button-row { display: flex; flex-wrap: wrap; gap: 0.8rem; margin-top: 1.2rem; }
+
+.field { margin-bottom: 1.2rem; }
+.field label { display: block; font-weight: 700; color: var(--navy); }
+.field small { display: block; color: var(--muted); font-size: 0.95rem; }
+input, select, textarea {
+  width: 100%;
+  padding: 0.6rem 0.75rem;
+  border: 1px solid #7c8ba5;
+  border-radius: 6px;
+  background: var(--white);
+  color: var(--ink);
+  font: inherit;
+}
+input[type="range"] { padding: 0; border: 0; background: transparent; accent-color: var(--blue); height: 2rem; }
+[aria-invalid="true"] { border: 2px solid var(--orange); }
+.field-error { margin: 0.25rem 0 0; color: var(--orange); font-size: 1rem; font-weight: 500; }
+.form-message { margin: 1rem 0 0; padding: 0.8rem 1rem; border-left: 4px solid var(--green); background: #e8f6ef; }
+.form-message.is-error { border-color: var(--orange); background: #fdf0e8; }
+
+.filter-buttons { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-bottom: 1.5rem; }
+.filter-buttons button {
+  padding: 0.45rem 1rem;
+  border: 1px solid var(--navy);
+  border-radius: 6px;
+  background: var(--white);
+  color: var(--navy);
+  font: inherit;
+  cursor: pointer;
+}
+.filter-buttons button:hover { background: var(--sky); }
+.filter-buttons button[aria-pressed="true"] { background: var(--navy); color: var(--white); }
+
+/* ---------- 6. Page parts ---------- */
+
+/* Home: the street scene. js/home.js moves the sun and changes --sky-now. */
+.hero { --sky-now: #cfe8ff; background: var(--sky-now); overflow: hidden; }
+.hero-text { padding: clamp(2rem, 5vw, 3.5rem) 0 0; position: relative; }
+.hero-text h1 { max-width: 15ch; }
+.hero-text p { max-width: 44ch; font-size: 1.25rem; }
+.hero-scene { width: 100%; margin-top: clamp(-9rem, -10vw, 0rem); }
+.sun-control { background: var(--navy); color: var(--white); padding: 1.2rem 0; }
+.sun-control .wrap { display: grid; grid-template-columns: 1.4fr repeat(3, 1fr); gap: 1.5rem; align-items: center; }
+.sun-control label { font-weight: 700; }
+.sun-control input { accent-color: var(--sun); }
+.sun-control .note { color: #d3def0; }
+
+.reading strong { display: block; font: 700 1.7rem/1.2 var(--heading-font); font-variant-numeric: tabular-nums; }
+
+/* How it works: numbered steps, because the order matters */
+.steps { display: grid; grid-template-columns: 300px 1fr; gap: 2rem; }
+.step-list { display: grid; gap: 0.4rem; align-content: start; }
+.step-list button {
+  padding: 0.7rem 1rem;
+  border: 0;
+  border-left: 4px solid var(--line);
+  background: transparent;
+  color: var(--ink);
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+.step-list button:hover { background: var(--sky); }
+.step-list button[aria-pressed="true"] { border-color: var(--sun); background: var(--sky); font-weight: 700; }
+
+.flow-line { fill: none; stroke: var(--sun); stroke-width: 5; stroke-dasharray: 10 12; animation: flow 1.2s linear infinite; }
+@keyframes flow { to { stroke-dashoffset: -22; } }
+
+/* About */
+.goal-number { font: 700 12rem/0.95 var(--heading-font); color: var(--sun); }
+.member { padding-top: 1.2rem; border-top: 4px solid var(--sun); }
+.member-initials { display: grid; place-items: center; width: 84px; height: 84px; margin-bottom: 1rem; border-radius: 10px; background: var(--navy); color: var(--sun); font: 700 1.8rem var(--heading-font); }
+
+/* Solutions */
+.package { display: grid; grid-template-columns: 1fr 1.2fr; gap: 2rem; align-items: center; padding: 2rem 0; border-bottom: 1px solid var(--line); }
+.package img { width: 100%; border-radius: 10px; background: var(--sky); }
+.facts { display: flex; flex-wrap: wrap; gap: 1rem 2rem; margin: 1rem 0; }
+.facts dt { color: var(--muted); font-size: 1rem; }
+.facts dd { margin: 0; font: 700 1.35rem var(--heading-font); color: var(--navy); }
+
+/* Calculator */
+.result-main { font: 700 clamp(2.4rem, 6vw, 3.6rem)/1.05 var(--heading-font); color: var(--sun); }
+.result-list { margin: 1.2rem 0 0; }
+.result-list div { display: flex; justify-content: space-between; gap: 1rem; padding: 0.5rem 0; border-top: 1px solid #6f84ae; }
+.result-list dt { margin: 0; }
+.result-list dd { margin: 0; font-weight: 700; text-align: right; }
+.chart-key { display: flex; flex-wrap: wrap; gap: 0.3rem 1.5rem; }
+.chart-key span::before { content: ""; display: inline-block; width: 14px; height: 14px; margin-right: 0.5rem; border-radius: 3px; background: var(--key-colour); }
+.chart text { fill: var(--muted); font: 15px var(--body-font); }
+.chart .bar:hover rect { opacity: 0.75; }
+.chart-reading { min-height: 1.6em; font-weight: 700; color: var(--navy); }
+
+/* Quiz */
+.quiz { max-width: 720px; }
+.quiz progress { width: 100%; height: 10px; accent-color: var(--blue); }
+.quiz fieldset { margin: 1.5rem 0; padding: 0; border: 0; }
+.quiz legend { margin-bottom: 1rem; font: 700 1.6rem/1.2 var(--heading-font); color: var(--navy); }
+.answer { display: flex; gap: 0.8rem; align-items: center; margin-bottom: 0.7rem; padding: 0.8rem 1rem; border: 1px solid #7c8ba5; border-radius: 8px; cursor: pointer; }
+.answer:hover { background: var(--sky); }
+.answer:has(input:checked) { border-color: var(--navy); background: var(--sky); box-shadow: inset 0 0 0 1px var(--navy); }
+.answer input { width: 1.2rem; height: 1.2rem; accent-color: var(--navy); }
+
+/* FAQ */
+.faq details { border-bottom: 1px solid var(--line); }
+.faq summary { padding: 1rem 0; color: var(--navy); font-size: 1.2rem; font-weight: 700; cursor: pointer; }
+
+/* Saved plans */
+.saved-item { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 1rem; padding: 1.2rem 0; border-bottom: 1px solid var(--line); }
+.saved-item p, .saved-item h3 { margin: 0; overflow-wrap: anywhere; }
+
+/* ---------- 7. Small screens ---------- */
+@media (max-width: 860px) {
+  .two-columns, .three-columns, .steps, .package, .site-footer .wrap { grid-template-columns: 1fr; }
+  .sun-control .wrap { grid-template-columns: 1fr 1fr 1fr; gap: 0.8rem; }
+  .sun-control .slider { grid-column: 1 / -1; }
+  .reading strong { font-size: 1.35rem; }
+
+  .menu-button { display: block; padding: 0.4rem 0.9rem; border: 1px solid var(--white); border-radius: 6px; background: transparent; color: var(--white); font: inherit; cursor: pointer; }
+  .top-bar .wrap { flex-wrap: wrap; padding-block: 0.6rem; }
+  .main-menu { display: none; width: 100%; flex-direction: column; }
+  .main-menu.open { display: flex; }
+
+  /* Keep drawings readable: scroll them sideways instead of shrinking */
+  .chart svg, .flow-diagram svg { width: 640px; max-width: none; }
+
+  /* Zoom in on the middle of the street scene */
+  .hero-scene { width: 170%; max-width: none; margin-left: -35%; margin-top: 0; }
+}
+
+/* ---------- 8. Reduced motion ---------- */
+@media (prefers-reduced-motion: reduce) {
+  * { animation: none !important; transition: none !important; }
+}
