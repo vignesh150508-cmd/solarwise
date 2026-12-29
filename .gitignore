@@ -1,0 +1,6 @@
+# The database can hold names, emails and phone numbers. Never upload it.
+*.db
+__pycache__/
+venv/
+.venv/
+.claude/
