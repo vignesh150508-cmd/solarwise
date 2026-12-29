@@ -1,0 +1,29 @@
+SOLARWISE - SITE VISIT CHECKLIST
+Print this page and fill it in when an installer visits your shop.
+
+BEFORE THE VISIT
+[ ] Last 12 electricity bills
+[ ] Proof that you own the roof, or written permission from the owner
+[ ] Your sanctioned load (printed on the electricity bill): ________ kW
+
+ON THE ROOF
+[ ] Clear area without shade from 9 am to 3 pm: ________ sq ft
+[ ] Things that cast shade: ______________________________
+[ ] Roof type (concrete / metal sheet / tiles): ____________
+[ ] Has an engineer checked the roof strength?   Yes / No
+[ ] Is there safe access for cleaning the panels? Yes / No
+
+ASK EVERY INSTALLER THE SAME QUESTIONS
+                                    Installer 1   Installer 2   Installer 3
+System size (kW)                    ___________   ___________   ___________
+Total price including tax           ___________   ___________   ___________
+Expected units in the first year    ___________   ___________   ___________
+Panel warranty (years)              ___________   ___________   ___________
+Inverter warranty (years)           ___________   ___________   ___________
+Who applies for net metering?       ___________   ___________   ___________
+Yearly service cost                 ___________   ___________   ___________
+
+BEFORE YOU PAY
+[ ] The final price and work are written in one agreement
+[ ] Payment is split into stages
+[ ] You know who to call when something fails
