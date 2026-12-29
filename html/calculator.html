@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Savings calculator | SolarWise</title>
+  <meta name="description" content="Work out the size, cost, savings and payback time of rooftop solar for your shop.">
+  <link rel="icon" href="../images/logo.svg">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body data-page="calculator" data-root="../">
+  <header id="site-header"></header>
+
+  <main id="main">
+    <section class="page-title">
+      <div class="wrap">
+        <h1>What would solar save your shop?</h1>
+        <p>Take one electricity bill and enter four numbers. The result changes as you type.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap two-columns">
+        <!-- data-table="plans": js/forms.js saves this form in the plans table -->
+        <form id="plan-form" data-table="plans" data-keep data-success="Plan saved. Find it under Saved plans." novalidate>
+          <div class="field">
+            <label for="monthly_bill">Average monthly bill (₹)</label>
+            <input type="number" id="monthly_bill" name="monthly_bill" value="12000" min="500" max="1000000" step="any" required data-error="Enter an amount from 500 to 10,00,000.">
+            <input type="range" data-slider-for="monthly_bill" min="500" max="50000" step="500" value="12000" aria-label="Average monthly bill slider">
+            <p class="field-error" id="monthly_bill-error" role="alert" hidden></p>
+          </div>
+          <div class="field">
+            <label for="tariff">Price for each unit (₹)</label>
+            <small>On your bill as energy charge, tariff or rate.</small>
+            <input type="number" id="tariff" name="tariff" value="9" min="1" max="30" step="any" required data-error="Enter a price from 1 to 30.">
+            <input type="range" data-slider-for="tariff" min="3" max="15" step="0.5" value="9" aria-label="Price for each unit slider">
+            <p class="field-error" id="tariff-error" role="alert" hidden></p>
+          </div>
+          <div class="field">
+            <label for="roof_area">Clear roof space (sq ft)</label>
+            <small>Leave out areas under tanks, signs or shade. 110 sq ft fits 1 kW.</small>
+            <input type="number" id="roof_area" name="roof_area" value="900" min="110" max="100000" step="any" required data-error="Enter an area from 110 to 1,00,000.">
+            <input type="range" data-slider-for="roof_area" min="110" max="5000" step="10" value="900" aria-label="Clear roof space slider">
+            <p class="field-error" id="roof_area-error" role="alert" hidden></p>
+          </div>
+          <div class="field">
+            <label for="cost_per_kw">Installer’s price for each kW (₹)</label>
+            <small>Keep 55,000 if you do not have a quote yet.</small>
+            <input type="number" id="cost_per_kw" name="cost_per_kw" value="55000" min="20000" max="150000" step="any" required data-error="Enter a price from 20,000 to 1,50,000.">
+            <p class="field-error" id="cost_per_kw-error" role="alert" hidden></p>
+          </div>
+          <div class="field">
+            <label for="name">Name this plan to save it</label>
+            <input type="text" id="name" name="name" minlength="2" maxlength="60" placeholder="Main Street shop" required data-error="Give the plan a name of at least 2 letters.">
+            <p class="field-error" id="name-error" role="alert" hidden></p>
+          </div>
+          <button class="button" type="submit">Save this plan</button>
+          <p class="form-message" role="status" hidden></p>
+        </form>
+
+        <div>
+          <div class="solar-block">
+            <p>You could save about</p>
+            <p class="result-main" id="result-saving"></p>
+            <dl class="result-list">
+              <div><dt>Suggested size</dt><dd id="result-size"></dd></div>
+              <div><dt>Cost</dt><dd id="result-cost"></dd></div>
+              <div><dt>Pays for itself in</dt><dd id="result-payback"></dd></div>
+              <div><dt>Share of bill covered</dt><dd id="result-covered"></dd></div>
+              <div><dt>Gain after 25 years</dt><dd id="result-total"></dd></div>
+              <div><dt>CO₂ avoided each year</dt><dd id="result-co2"></dd></div>
+            </dl>
+          </div>
+          <p id="result-tip" class="note"></p>
+          <a class="button button-plain" id="quote-link" href="quote.html">Request a quote for this size</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-sky">
+      <div class="wrap">
+        <h2>Your money, year by year</h2>
+        <div class="chart-key">
+          <span style="--key-colour: var(--orange)">Still recovering the cost</span>
+          <span style="--key-colour: var(--blue)">Money gained</span>
+        </div>
+        <p class="chart-reading" id="chart-reading">Point at a bar to see that year.</p>
+        <div class="chart table-scroll" id="chart"></div>
+        <p class="note">Year of use. 1L means one lakh rupees (₹1,00,000).</p>
+        <details>
+          <summary>Show the numbers in a table</summary>
+          <table>
+            <thead><tr><th>Year</th><th>Balance at the end of the year</th></tr></thead>
+            <tbody id="chart-table"></tbody>
+          </table>
+        </details>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <h2>What this estimate assumes</h2>
+        <ul>
+          <li>1 kW makes 4 units on an average day, and panels weaken by 0.7% each year.</li>
+          <li>Upkeep costs 1% of the system price each year.</li>
+          <li>Your unit price stays the same for 25 years. If it rises, you save more.</li>
+          <li>Net metering credits extra daytime units at your unit price. Rules differ by state.</li>
+          <li>Loan interest, tax benefits and a new inverter (often needed once) are not included.</li>
+        </ul>
+        <p><a href="about.html#sources">See where the numbers come from</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+  <script src="../js/site-info.js"></script>
+  <script src="../js/layout.js"></script>
+  <script src="../js/solar-math.js"></script>
+  <script src="../js/api.js"></script>
+  <script src="../js/forms.js"></script>
+  <script src="../js/calculator.js"></script>
+</body>
+</html>

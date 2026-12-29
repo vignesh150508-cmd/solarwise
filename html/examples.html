@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Example shops | SolarWise</title>
+  <meta name="description" content="Worked examples of rooftop solar for a bakery, a tailor and a workshop.">
+  <link rel="icon" href="../images/logo.svg">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body data-page="examples" data-root="../">
+  <header id="site-header"></header>
+
+  <main id="main">
+    <section class="page-title">
+      <div class="wrap">
+        <h1>What solar does for three kinds of shop</h1>
+        <p>These are worked examples, not real customers. The numbers come from our calculator.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="filter-buttons" id="example-buttons" role="group" aria-label="Choose a shop">
+          <button type="button" data-example="bakery" aria-pressed="true">Bakery</button>
+          <button type="button" data-example="tailor" aria-pressed="false">Tailor</button>
+          <button type="button" data-example="workshop" aria-pressed="false">Workshop</button>
+        </div>
+
+        <!-- Filled by js/pages.js -->
+        <div class="two-columns" aria-live="polite">
+          <div>
+            <img id="example-image" src="../images/bakery.svg" alt="" width="480" height="320">
+            <h2 id="example-title"></h2>
+            <p id="example-story"></p>
+          </div>
+          <div class="solar-block">
+            <p>Monthly bill goes from <strong id="example-before"></strong> to about</p>
+            <p class="result-main" id="example-after"></p>
+            <dl class="result-list">
+              <div><dt>System size</dt><dd id="example-size"></dd></div>
+              <div><dt>Cost</dt><dd id="example-cost"></dd></div>
+              <div><dt>Share of bill covered</dt><dd id="example-covered"></dd></div>
+              <div><dt>Pays for itself in</dt><dd id="example-payback"></dd></div>
+            </dl>
+          </div>
+        </div>
+        <p class="note">The new bill leaves out fixed charges and assumes net metering credits the extra daytime units.</p>
+      </div>
+    </section>
+
+    <section class="section section-sky">
+      <div class="wrap">
+        <h2>What the three examples show</h2>
+        <div class="three-columns">
+          <div><h3>Use sets the size</h3><p>The bakery has roof to spare, so its size depends on how much power it needs.</p></div>
+          <div><h3>Shade costs money</h3><p>The tailor’s water tank takes roof space, so solar covers only part of the bill.</p></div>
+          <div><h3>Bigger is cheaper for each kW</h3><p>We gave the workshop a lower price for each kilowatt, as larger jobs often get.</p></div>
+        </div>
+        <a class="button" href="calculator.html">Use my own numbers</a>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+  <script src="../js/site-info.js"></script>
+  <script src="../js/layout.js"></script>
+  <script src="../js/solar-math.js"></script>
+  <script src="../js/pages.js"></script>
+</body>
+</html>

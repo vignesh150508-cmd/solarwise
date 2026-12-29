@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ways to pay | SolarWise</title>
+  <meta name="description" content="Compare buying rooftop solar with cash, taking a loan and renting.">
+  <link rel="icon" href="../images/logo.svg">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body data-page="financing" data-root="../">
+  <header id="site-header"></header>
+
+  <main id="main">
+    <section class="page-title">
+      <div class="wrap">
+        <h1>Three ways to pay for solar</h1>
+        <p>Paying cash usually gains the most. A loan or rental lets you start without a large payment.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap three-columns">
+        <div><h2>Buy with cash</h2><p>You own the system from the first day and keep all the savings. You also carry the full cost and the upkeep.</p></div>
+        <div><h2>Take a loan</h2><p>You own the system and pay the bank each month. When the loan ends, the savings are yours.</p></div>
+        <div><h2>Rent the system</h2><p>A company owns and looks after the panels on your roof. You pay it for each unit, at less than the grid price. This is also called RESCO or OPEX.</p></div>
+      </div>
+    </section>
+
+    <section class="section section-sky">
+      <div class="wrap">
+        <h2>Compare them with your numbers</h2>
+        <form id="finance-form" class="three-columns" novalidate>
+          <div class="field"><label for="size">System size (kW)</label><input type="number" id="size" value="8" min="1" max="500" step="any" required data-error="Enter a size from 1 to 500."><p class="field-error" id="size-error" role="alert" hidden></p></div>
+          <div class="field"><label for="price_per_kw">Price for each kW (₹)</label><input type="number" id="price_per_kw" value="55000" min="20000" max="150000" step="any" required data-error="Enter a price from 20,000 to 1,50,000."><p class="field-error" id="price_per_kw-error" role="alert" hidden></p></div>
+          <div class="field"><label for="grid_price">Grid price for each unit (₹)</label><input type="number" id="grid_price" value="9" min="1" max="30" step="any" required data-error="Enter a price from 1 to 30."><p class="field-error" id="grid_price-error" role="alert" hidden></p></div>
+          <div class="field"><label for="loan_rate">Loan interest (% a year)</label><input type="number" id="loan_rate" value="10" min="0" max="30" step="any" required data-error="Enter a rate from 0 to 30."><p class="field-error" id="loan_rate-error" role="alert" hidden></p></div>
+          <div class="field"><label for="loan_years">Loan length (years)</label><input type="number" id="loan_years" value="5" min="1" max="10" step="1" required data-error="Enter whole years from 1 to 10."><p class="field-error" id="loan_years-error" role="alert" hidden></p></div>
+          <div class="field"><label for="rent_price">Rental price for each unit (₹)</label><input type="number" id="rent_price" value="6" min="1" max="30" step="any" required data-error="Enter a price from 1 to 30."><p class="field-error" id="rent_price-error" role="alert" hidden></p></div>
+        </form>
+
+        <p id="finance-summary" role="status"></p>
+        <div class="table-scroll">
+          <table>
+            <thead><tr><th>Option</th><th>Pay today</th><th>Pay each month</th><th>Left over each month, first year</th><th>Gain after 10 years</th></tr></thead>
+            <tbody id="finance-table"></tbody>
+          </table>
+        </div>
+        <p class="note">Assumes your shop uses all the power. The loan covers the full cost. The interest and rental price are only starting values, so replace them with real offers.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap two-columns">
+        <div>
+          <h2>Help that may be available</h2>
+          <h3>Tax depreciation</h3>
+          <p>A business may be able to claim a higher depreciation rate on solar equipment, which lowers its tax. Ask your accountant for the current rate and rules.</p>
+          <h3>Loans without collateral</h3>
+          <p>Some small businesses can get a loan backed by the CGTMSE guarantee instead of property. Ask your bank if you qualify. Udyam registration is usually the first step.</p>
+        </div>
+        <div>
+          <h2>A common mix-up</h2>
+          <p>The PM Surya Ghar subsidy is for homes. A shop on a business connection should not count on it when planning.</p>
+          <p>If an installer promises a subsidy for your business, ask for the government order in writing before you pay.</p>
+          <p><a href="https://mercomindia.com/a-guide-to-solar-financing-options-for-msmes-at-competitive-lending-rates">Read Mercom’s guide to solar loans for small businesses</a></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+  <script src="../js/site-info.js"></script>
+  <script src="../js/layout.js"></script>
+  <script src="../js/solar-math.js"></script>
+  <script src="../js/forms.js"></script>
+  <script src="../js/financing.js"></script>
+</body>
+</html>

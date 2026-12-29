@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Request a quote | SolarWise</title>
+  <meta name="description" content="Prepare a rooftop solar quote request for your business.">
+  <link rel="icon" href="../images/logo.svg">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body data-page="quote" data-root="../">
+  <header id="site-header"></header>
+
+  <main id="main">
+    <section class="page-title">
+      <div class="wrap">
+        <h1>Request a quote</h1>
+        <p>Tell us about your business and the system you want.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap two-columns">
+        <!-- data-table="quotes": js/forms.js saves this in the quotes table -->
+        <form data-table="quotes" data-success="Quote request saved. Find it under Tools, Saved plans." novalidate>
+          <div class="field">
+            <label for="business">Business name</label>
+            <input type="text" id="business" name="business" minlength="2" maxlength="80" autocomplete="organization" required data-error="Enter the business name.">
+            <p class="field-error" id="business-error" role="alert" hidden></p>
+          </div>
+          <div class="field">
+            <label for="contact_name">Your name</label>
+            <input type="text" id="contact_name" name="contact_name" minlength="2" maxlength="60" autocomplete="name" required data-error="Enter your name.">
+            <p class="field-error" id="contact_name-error" role="alert" hidden></p>
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" maxlength="120" pattern="[^\s@]+@[^\s@]+\.[^\s@]+" autocomplete="email" required data-error="Enter an email like name@example.com.">
+            <p class="field-error" id="email-error" role="alert" hidden></p>
+          </div>
+          <div class="field">
+            <label for="phone">Mobile number</label>
+            <small>10 digits, without +91.</small>
+            <input type="tel" id="phone" name="phone" pattern="[6-9][0-9]{9}" autocomplete="tel-national" required data-error="Enter a 10-digit mobile number.">
+            <p class="field-error" id="phone-error" role="alert" hidden></p>
+          </div>
+          <div class="field">
+            <label for="city">City or town</label>
+            <input type="text" id="city" name="city" minlength="2" maxlength="60" autocomplete="address-level2" required data-error="Enter your city or town.">
+            <p class="field-error" id="city-error" role="alert" hidden></p>
+          </div>
+          <div class="field">
+            <label for="size_kw">System size (kW)</label>
+            <small>Not sure? <a href="calculator.html">Use the calculator</a> first.</small>
+            <input type="number" id="size_kw" name="size_kw" min="1" max="500" step="any" required data-error="Enter a size from 1 to 500.">
+            <p class="field-error" id="size_kw-error" role="alert" hidden></p>
+          </div>
+          <div class="field">
+            <label for="payment">How would you like to pay?</label>
+            <select id="payment" name="payment" required data-error="Choose one of the options.">
+              <option value="">Choose an option</option>
+              <option value="cash">Buy with cash</option>
+              <option value="loan">Take a loan</option>
+              <option value="rent">Rent the system</option>
+              <option value="unsure">I am not sure yet</option>
+            </select>
+            <p class="field-error" id="payment-error" role="alert" hidden></p>
+          </div>
+          <button class="button" type="submit">Save quote request</button>
+          <p class="form-message" role="status" hidden></p>
+        </form>
+
+        <div>
+          <div class="solar-block">
+            <h2>This is a student project</h2>
+            <p>Your request is saved to show how the website works. It is not sent to a real installer, so please use made-up contact details.</p>
+          </div>
+          <h2 style="margin-top: 2rem">When you ask real installers</h2>
+          <ul>
+            <li>Ask three of them for the same size</li>
+            <li>Get the yearly units in writing</li>
+            <li>Ask who applies for net metering</li>
+            <li>Never pay the full amount before the work starts</li>
+          </ul>
+          <a class="button button-plain" href="../assets/site-visit-checklist.txt" download>Download the site visit checklist</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+  <script src="../js/site-info.js"></script>
+  <script src="../js/layout.js"></script>
+  <script src="../js/api.js"></script>
+  <script src="../js/forms.js"></script>
+</body>
+</html>

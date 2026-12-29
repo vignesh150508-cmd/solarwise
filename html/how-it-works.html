@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>How solar works | SolarWise</title>
+  <meta name="description" content="How rooftop solar powers a shop, and the six steps to get it.">
+  <link rel="icon" href="../images/logo.svg">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body data-page="how" data-root="../">
+  <header id="site-header"></header>
+
+  <main id="main">
+    <section class="page-title">
+      <div class="wrap">
+        <h1>How sunlight runs your shop</h1>
+        <p>The panels power your shop first. The grid fills any gap, and takes what is left over.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <!-- The moving lines are animated in style.css (.flow-line) -->
+        <div class="flow-diagram table-scroll">
+        <svg class="solar-block" viewBox="0 0 1000 330" role="img" aria-label="Electricity flows from the solar panels to the inverter, then to the shop. It flows both ways between the shop and the grid through the net meter.">
+          <path class="flow-line" d="M190 130h130M430 130h130M680 130h130"/>
+          <g fill="none" stroke="#ffffff" stroke-width="4">
+            <path d="M70 90h110l-18 80H52z M106 90l-14 80M143 90l-14 80M61 130h110"/>
+            <rect x="330" y="80" width="90" height="100" rx="8"/><path d="M350 130q12-26 25 0t25 0"/>
+            <path d="M572 110h96l10 24H562zM574 134v50h92v-50M606 184v-30h26v30"/>
+            <circle cx="860" cy="130" r="44"/><path d="M860 130l20-24M836 152h48"/>
+          </g>
+          <g fill="#ffffff" text-anchor="middle" font-family="Mukta, Segoe UI, sans-serif">
+            <g font-size="26" font-weight="700"><text x="118" y="224">Panels</text><text x="375" y="224">Inverter</text><text x="620" y="224">Your shop</text><text x="860" y="224">Net meter</text></g>
+            <g font-size="20"><text x="118" y="254">turn sunlight</text><text x="118" y="280">into DC power</text><text x="375" y="254">changes it to AC,</text><text x="375" y="280">which machines use</text><text x="620" y="254">uses solar power</text><text x="620" y="280">before grid power</text><text x="860" y="254">counts units taken</text><text x="860" y="280">and units sent back</text></g>
+          </g>
+        </svg>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-sky">
+      <div class="wrap">
+        <h2>Six steps from idea to power</h2>
+        <p>Choose a step to see what you do and what to watch for.</p>
+        <div class="steps">
+          <div class="step-list">
+            <button type="button" data-step="step-1" aria-pressed="true">1. Read your bills</button>
+            <button type="button" data-step="step-2" aria-pressed="false">2. Check the roof</button>
+            <button type="button" data-step="step-3" aria-pressed="false">3. Compare quotes</button>
+            <button type="button" data-step="step-4" aria-pressed="false">4. Arrange the money</button>
+            <button type="button" data-step="step-5" aria-pressed="false">5. Get approval and install</button>
+            <button type="button" data-step="step-6" aria-pressed="false">6. Switch on and look after it</button>
+          </div>
+          <div aria-live="polite">
+            <article class="step-detail" id="step-1">
+              <h3>Read your bills</h3>
+              <p>Collect the last 12 electricity bills. Find the units used, the price for each unit and your sanctioned load. Use an average month, because summer bills are often higher.</p>
+              <p><strong>Watch for:</strong> fixed charges. Solar lowers the units you buy, but fixed charges stay on the bill.</p>
+              <a class="button" href="calculator.html">Try your bill in the calculator</a>
+            </article>
+            <article class="step-detail" id="step-2" hidden>
+              <h3>Check the roof</h3>
+              <p>Each kilowatt needs about 110 square feet without shade. An installer should visit, measure the roof and check that it can carry the weight.</p>
+              <p><strong>Watch for:</strong> water tanks, signs and trees that cast a shadow between 9 am and 3 pm.</p>
+              <a class="button" href="../assets/site-visit-checklist.txt" download>Download the site visit checklist</a>
+            </article>
+            <article class="step-detail" id="step-3" hidden>
+              <h3>Compare quotes</h3>
+              <p>Ask at least three installers for the same system size. Compare the total price with tax, the expected units each year, the warranty and the service cost.</p>
+              <p><strong>Watch for:</strong> a low price with a short inverter warranty, or no written estimate of the units.</p>
+              <a class="button" href="quote.html">Prepare a quote request</a>
+            </article>
+            <article class="step-detail" id="step-4" hidden>
+              <h3>Arrange the money</h3>
+              <p>You can pay cash, take a loan or rent a system and pay for the units it makes. Each one changes what you pay today and what you gain later.</p>
+              <p><strong>Watch for:</strong> loan fees, and the length of a rental agreement.</p>
+              <a class="button" href="financing.html">Compare ways to pay</a>
+            </article>
+            <article class="step-detail" id="step-5" hidden>
+              <h3>Get approval and install</h3>
+              <p>Your electricity company (DISCOM) must approve the connection. The installer usually handles the application. The work on the roof follows after approval.</p>
+              <p><strong>Watch for:</strong> state rules. Net metering limits for businesses differ from state to state.</p>
+              <a class="button" href="faq.html">Read common questions</a>
+            </article>
+            <article class="step-detail" id="step-6" hidden>
+              <h3>Switch on and look after it</h3>
+              <p>After the inspection and the new meter, the system can start. Clean off dust regularly, and compare the units made each month with the estimate.</p>
+              <p><strong>Watch for:</strong> a sudden drop in units. It often means dust, new shade or an inverter fault.</p>
+              <a class="button" href="examples.html">See example shops</a>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+  <script src="../js/site-info.js"></script>
+  <script src="../js/layout.js"></script>
+  <script src="../js/pages.js"></script>
+</body>
+</html>

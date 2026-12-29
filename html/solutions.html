@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Solar packages | SolarWise</title>
+  <meta name="description" content="Three rooftop solar sizes for small, medium and large shops.">
+  <link rel="icon" href="../images/logo.svg">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body data-page="solutions" data-root="../">
+  <header id="site-header"></header>
+
+  <main id="main">
+    <section class="page-title">
+      <div class="wrap">
+        <h1>Three sizes to start from</h1>
+        <p>Use these as a guide before you talk to an installer. Costs assume ₹55,000 for each kilowatt.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="filter-buttons" id="package-filter" role="group" aria-label="Filter by shop size">
+          <button type="button" data-type="all" aria-pressed="true">All sizes</button>
+          <button type="button" data-type="small" aria-pressed="false">Small shop</button>
+          <button type="button" data-type="medium" aria-pressed="false">Medium shop</button>
+          <button type="button" data-type="large" aria-pressed="false">Workshop or factory</button>
+        </div>
+
+        <!-- data-size is the size in kW. js/pages.js fills in the numbers. -->
+        <article class="package" data-type="small" data-size="3">
+          <img src="../images/tailor.svg" alt="Tailor shop with panels beside a water tank" width="480" height="320">
+          <div>
+            <h2>Counter: 3 kW</h2>
+            <p>For lights, fans, a computer and a few small machines. It fits beside a water tank on a small roof.</p>
+            <dl class="facts">
+              <div><dt>Cost, about</dt><dd class="cost"></dd></div>
+              <div><dt>Clear roof</dt><dd class="roof"></dd></div>
+              <div><dt>Makes</dt><dd class="units"></dd></div>
+            </dl>
+            <a class="button" href="quote.html?size=3">Request a 3 kW quote</a>
+          </div>
+        </article>
+
+        <article class="package" data-type="medium" data-size="8">
+          <img src="../images/bakery.svg" alt="Bakery with a row of panels" width="480" height="320">
+          <div>
+            <h2>Kitchen: 8 kW</h2>
+            <p>For shops with refrigerators, ovens or air conditioning that run through the day.</p>
+            <dl class="facts">
+              <div><dt>Cost, about</dt><dd class="cost"></dd></div>
+              <div><dt>Clear roof</dt><dd class="roof"></dd></div>
+              <div><dt>Makes</dt><dd class="units"></dd></div>
+            </dl>
+            <a class="button" href="quote.html?size=8">Request an 8 kW quote</a>
+          </div>
+        </article>
+
+        <article class="package" data-type="large" data-size="20">
+          <img src="../images/workshop.svg" alt="Workshop with a sloping roof covered in panels" width="480" height="320">
+          <div>
+            <h2>Workshop: 20 kW</h2>
+            <p>For motors, compressors and welding sets. A wide sheet roof works well after an engineer checks its strength.</p>
+            <dl class="facts">
+              <div><dt>Cost, about</dt><dd class="cost"></dd></div>
+              <div><dt>Clear roof</dt><dd class="roof"></dd></div>
+              <div><dt>Makes</dt><dd class="units"></dd></div>
+            </dl>
+            <a class="button" href="quote.html?size=20">Request a 20 kW quote</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section section-sky">
+      <div class="wrap two-columns">
+        <div>
+          <h2>What a complete system includes</h2>
+          <ul>
+            <li>Solar panels and a mounting frame</li>
+            <li>An inverter, wiring and safety switches</li>
+            <li>Earthing and lightning protection</li>
+            <li>The net metering application and inspection</li>
+          </ul>
+        </div>
+        <div>
+          <h2>Do you need a battery?</h2>
+          <p>Most daytime shops can start without one, which keeps the cost down. A normal grid-connected system switches off during a power cut for safety, so consider a battery if power cuts stop your work.</p>
+          <a class="button" href="calculator.html">Find my exact size</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+  <script src="../js/site-info.js"></script>
+  <script src="../js/layout.js"></script>
+  <script src="../js/solar-math.js"></script>
+  <script src="../js/pages.js"></script>
+</body>
+</html>
