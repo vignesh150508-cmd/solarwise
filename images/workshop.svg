@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 480 320">
+  <defs>
+    <g id="panel">
+      <path d="M10 0h50l-10 34H0z" fill="#14274e"/>
+      <path d="M26 0L16 34M43 0L33 34M5 17h50" stroke="#7fa4dc" stroke-width="1.5"/>
+    </g>
+  </defs>
+  <rect width="480" height="320" fill="#e4f1fd"/>
+  <circle cx="420" cy="42" r="24" fill="#ffc629"/>
+  <rect y="284" width="480" height="36" fill="#b9c7d8"/>
+  <!-- sloping sheet roof covered with panels -->
+  <path d="M52 40h360l36 92H16z" fill="#8795aa"/>
+  <use xlink:href="#panel" x="66" y="48"/><use xlink:href="#panel" x="124" y="48"/><use xlink:href="#panel" x="182" y="48"/><use xlink:href="#panel" x="240" y="48"/><use xlink:href="#panel" x="298" y="48"/><use xlink:href="#panel" x="350" y="48"/>
+  <use xlink:href="#panel" x="52" y="90"/><use xlink:href="#panel" x="112" y="90"/><use xlink:href="#panel" x="172" y="90"/><use xlink:href="#panel" x="232" y="90"/><use xlink:href="#panel" x="292" y="90"/><use xlink:href="#panel" x="352" y="90"/>
+  <!-- building -->
+  <rect x="32" y="132" width="400" height="152" fill="#f1e4a8"/>
+  <rect x="140" y="140" width="184" height="32" rx="4" fill="#2a4275"/>
+  <text x="232" y="163" text-anchor="middle" font-family="Trebuchet MS, sans-serif" font-weight="700" font-size="20" fill="#ffffff">WORKSHOP</text>
+  <!-- open shutter -->
+  <rect x="60" y="182" width="230" height="102" fill="#39465e"/>
+  <path d="M60 182h230v22H60z" fill="#a9b6c8"/>
+  <path d="M60 189h230M60 196h230" stroke="#8795aa" stroke-width="2"/>
+  <!-- scooter being repaired -->
+  <g fill="none" stroke="#ffffff" stroke-width="6"><circle cx="120" cy="264" r="15"/><circle cx="210" cy="264" r="15"/></g>
+  <path d="M116 260l12-36h14l6 26h28l12-18h26l8 28h-26l-6-6h-46z" fill="#d8573c"/>
+  <path d="M120 222h20" stroke="#ffffff" stroke-width="5"/>
+  <!-- tool board -->
+  <rect x="316" y="190" width="92" height="60" fill="#ffffff" stroke="#2a4275" stroke-width="4"/>
+  <path d="M334 202v34M328 202h12M358 202v34M382 202v22" stroke="#53617c" stroke-width="6"/>
+  <circle cx="382" cy="230" r="7" fill="none" stroke="#53617c" stroke-width="5"/>
+</svg>

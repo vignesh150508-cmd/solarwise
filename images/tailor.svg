@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 480 320">
+  <defs>
+    <g id="panel">
+      <path d="M8 34v14M48 34v14" stroke="#53617c" stroke-width="4"/>
+      <path d="M10 0h56l-10 36H0z" fill="#14274e"/>
+      <path d="M28 0l-10 36M47 0L37 36M5 18h56" stroke="#7fa4dc" stroke-width="1.5"/>
+    </g>
+  </defs>
+  <rect width="480" height="320" fill="#e4f1fd"/>
+  <circle cx="70" cy="55" r="26" fill="#ffc629"/>
+  <rect y="284" width="480" height="36" fill="#b9c7d8"/>
+  <!-- panels and a water tank share the small roof -->
+  <use xlink:href="#panel" x="130" y="68"/><use xlink:href="#panel" x="206" y="68"/>
+  <path d="M294 100v16M334 100v16" stroke="#53617c" stroke-width="5"/>
+  <rect x="284" y="52" width="60" height="50" rx="7" fill="#27303f"/>
+  <path d="M284 68h60M284 84h60" stroke="#53617c" stroke-width="3"/>
+  <!-- building -->
+  <rect x="110" y="114" width="260" height="14" fill="#0b5a4a"/>
+  <rect x="120" y="128" width="240" height="156" fill="#cfe9dc"/>
+  <rect x="160" y="136" width="160" height="32" rx="4" fill="#0b5a4a"/>
+  <text x="240" y="159" text-anchor="middle" font-family="Trebuchet MS, sans-serif" font-weight="700" font-size="20" fill="#ffffff">TAILOR</text>
+  <path d="M130 176h220l10 26H120z" fill="#12866d"/>
+  <path d="M158 176h27l-3 26h-30zM212 176h27v26h-28zM266 176h27l3 26h-29zM320 176h30l10 26h-34z" fill="#ffffff"/>
+  <!-- window with clothes -->
+  <rect x="136" y="208" width="132" height="64" fill="#f4fbf8" stroke="#0b5a4a" stroke-width="4"/>
+  <path d="M142 218h120" stroke="#53617c" stroke-width="3"/>
+  <path d="M152 220h26l6 12-7 4v28h-24v-28l-7-4z" fill="#d8573c"/>
+  <path d="M190 220h26l6 12-7 4v28h-24v-28l-7-4z" fill="#ffc629"/>
+  <path d="M228 220h26l6 12-7 4v28h-24v-28l-7-4z" fill="#1f5fbf"/>
+  <rect x="284" y="208" width="60" height="76" fill="#0b5a4a"/>
+  <rect x="293" y="216" width="42" height="36" fill="#cfe8ff"/>
+  <circle cx="334" cy="262" r="4" fill="#ffc629"/>
+</svg>

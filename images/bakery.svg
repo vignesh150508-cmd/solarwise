@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 480 320">
+  <defs>
+    <g id="panel">
+      <path d="M8 34v14M48 34v14" stroke="#53617c" stroke-width="4"/>
+      <path d="M10 0h56l-10 36H0z" fill="#14274e"/>
+      <path d="M28 0l-10 36M47 0L37 36M5 18h56" stroke="#7fa4dc" stroke-width="1.5"/>
+    </g>
+  </defs>
+  <rect width="480" height="320" fill="#e4f1fd"/>
+  <circle cx="410" cy="55" r="26" fill="#ffc629"/>
+  <rect y="284" width="480" height="36" fill="#b9c7d8"/>
+  <!-- roof panels -->
+  <use xlink:href="#panel" x="82" y="68"/><use xlink:href="#panel" x="162" y="68"/>
+  <use xlink:href="#panel" x="242" y="68"/><use xlink:href="#panel" x="322" y="68"/>
+  <!-- building -->
+  <rect x="60" y="114" width="360" height="14" fill="#8a3d2b"/>
+  <rect x="70" y="128" width="340" height="156" fill="#f6d9b8"/>
+  <!-- sign -->
+  <rect x="150" y="136" width="180" height="32" rx="4" fill="#8a3d2b"/>
+  <text x="240" y="159" text-anchor="middle" font-family="Trebuchet MS, sans-serif" font-weight="700" font-size="20" fill="#ffffff">BAKERY</text>
+  <!-- awning -->
+  <path d="M80 176h320l12 26H68z" fill="#d8573c"/>
+  <path d="M120 176h40l-3 26h-43zM200 176h40v26h-42zM280 176h40l5 26h-43zM360 176h40l12 26h-45z" fill="#ffffff"/>
+  <!-- window with bread -->
+  <rect x="90" y="208" width="190" height="60" fill="#fff6e0" stroke="#8a3d2b" stroke-width="4"/>
+  <path d="M94 244h182" stroke="#8a3d2b" stroke-width="3"/>
+  <g fill="#c98236"><ellipse cx="120" cy="236" rx="17" ry="8"/><ellipse cx="162" cy="236" rx="17" ry="8"/><ellipse cx="204" cy="236" rx="17" ry="8"/><ellipse cx="248" cy="236" rx="17" ry="8"/><circle cx="118" cy="257" r="8"/><circle cx="144" cy="257" r="8"/><circle cx="170" cy="257" r="8"/><circle cx="222" cy="257" r="8"/><circle cx="250" cy="257" r="8"/></g>
+  <!-- door -->
+  <rect x="308" y="208" width="72" height="76" fill="#8a3d2b"/>
+  <rect x="318" y="216" width="52" height="36" fill="#cfe8ff"/>
+  <circle cx="368" cy="262" r="4" fill="#ffc629"/>
+</svg>
